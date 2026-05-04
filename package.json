@@ -1,0 +1,29 @@
+{
+  "name": "@netreward/tracker",
+  "version": "1.0.0",
+  "description": "Core NetReward tracking SDK for data consumption",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w"
+  },
+  "keywords": [
+    "netreward",
+    "tracking",
+    "data"
+  ],
+  "author": "NetReward Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/[USERNAME]/nrt-sdk-web.git"
+  },
+  "bugs": {
+    "url": "https://github.com/[USERNAME]/nrt-sdk-web/issues"
+  },
+  "homepage": "https://netreward.online",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
